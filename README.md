@@ -23,6 +23,8 @@ It integrates with an AI-based control system (voice + vision) and also supports
 
 The ESP32 acts as a **control server**, receiving commands and controlling motors accordingly.
 
+The system is designed with a modular architecture, separating hardware control from AI-based decision making.
+
 ### Command Flow:
 Client (Python / Mobile App / Browser)  
 → WiFi (HTTP / Socket)  
@@ -46,11 +48,11 @@ Client (Python / Mobile App / Browser)
 
 ## 🚧 Obstacle Avoidance
 
-- Uses ultrasonic sensor (HC-SR04)  
-- Continuously measures distance  
-- If object is closer than threshold:
-  - Car stops automatically  
-  - Prevents collisions  
+Implements real-time safety override:
+
+- Continuously monitors distance  
+- Overrides incoming commands if obstacle is too close  
+- Ensures collision-free operation  
 
 ---
 
@@ -74,7 +76,15 @@ To ensure reliable performance:
 
 ---
 
-## 📦 Hardware Components
+## 🧠 Design Highlights
+
+- Non-blocking sensor logic for real-time responsiveness  
+- Lightweight HTTP parsing for low-latency control  
+- Soft-start motor control to prevent voltage drops  
+- Fault-tolerant behavior under unstable power conditions  
+
+---
+
 ## 📦 Requirements
 
 ### 🔌 Hardware
@@ -83,20 +93,24 @@ To ensure reliable performance:
 - DC Motors  
 - Ultrasonic Sensor (HC-SR04)  
 - Battery Pack / Power Supply  
+
 ### 💻 Software / Environment
-- MicroPython or Arduino IDE  
-- ESP32 board support package installed
+- MicroPython firmware installed on ESP32  
+- Thonny / uPyCraft / any MicroPython uploader  
+
 ---
 
 ## ▶️ Setup Instructions
 
-1. Open the code in MicroPython / Arduino IDE  
-2. Connect hardware components  
-3. Upload the code to ESP32  
-4. Power the system  
-5. Connect to WiFi network:
-   SSID: ESP32_ROBOT Password: password123
-6. Send commands via browser/app  
+1. Flash MicroPython firmware onto ESP32  
+2. Open the code using Thonny / uPyCraft  
+3. Connect all hardware components  
+4. Upload `main.py` to ESP32  
+5. Power the system  
+6. Connect to WiFi network:  
+   SSID: **ESP32_ROBOT**  
+   Password: **password123**  
+7. Send commands via browser or mobile app  
 
 ---
 
@@ -122,12 +136,14 @@ https://github.com/choudharyowais473/voice-controlled-rc-car
 This repository represents the **hardware control layer** of the RC car system.
 
 It works in coordination with:
-- AI-based software (voice + vision)
-- External control interfaces (mobile/web)
+- AI-based software (voice + vision)  
+- External control interfaces (mobile/web)  
 
 Together, they form a complete robotics system.
+
+---
 
 ## 👨‍💻 Author
 
 Owais Choudhary  
-Engineering Student | AI & Robotics Enthusiast
+Engineering Student | AI, Robotics & Embedded Systems Enthusiast
