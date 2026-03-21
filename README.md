@@ -75,13 +75,17 @@ To ensure reliable performance:
 ---
 
 ## 📦 Hardware Components
+## 📦 Requirements
 
+### 🔌 Hardware
 - ESP32  
 - Motor Driver (L298N or equivalent)  
 - DC Motors  
 - Ultrasonic Sensor (HC-SR04)  
 - Battery Pack / Power Supply  
-
+### 💻 Software / Environment
+- MicroPython or Arduino IDE  
+- ESP32 board support package installed
 ---
 
 ## ▶️ Setup Instructions
