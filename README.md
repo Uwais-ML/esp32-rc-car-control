@@ -113,6 +113,16 @@ https://github.com/choudharyowais473/voice-controlled-rc-car
 
 ---
 
+## 🧩 System Role
+
+This repository represents the **hardware control layer** of the RC car system.
+
+It works in coordination with:
+- AI-based software (voice + vision)
+- External control interfaces (mobile/web)
+
+Together, they form a complete robotics system.
+
 ## 👨‍💻 Author
 
 Owais Choudhary  
